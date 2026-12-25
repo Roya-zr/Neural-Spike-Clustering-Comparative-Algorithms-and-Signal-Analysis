@@ -2,7 +2,6 @@
 
 **Exploratory signal analysis, spike preprocessing, PCA-based clustering, and stimulus-conditioned response analysis.**
 
-[Analysis notebook](clustring_spike.ipynb) · [Full report (Persian, PDF)](report.pdf)
 
 ## Overview
 
